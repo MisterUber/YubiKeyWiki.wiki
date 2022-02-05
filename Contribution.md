@@ -1,4 +1,4 @@
-# Setup and Contribution Information
+# Informationen zur Einrichtung und zum Beitragen
 
 Du hast einen Rechtschreibfehler gefunden oder möchtest mit einem weiteren Artikel zum YubiKey-Wiki beitragen? Dann bist du hier genau richtig!
 
